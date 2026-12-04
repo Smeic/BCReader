@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft diagonal drop shadow -->
+    <path android:pathData="M34,80L78,32L108,62L108,108L62,108Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="94"
+                android:endY="94"
+                android:startX="44"
+                android:startY="44"
+                android:type="linear">
+                <item
+                    android:color="#38000000"
+                    android:offset="0.0" />
+                <item
+                    android:color="#00000000"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Scanner viewfinder corner brackets (safe zone 24..84) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M26,35L26,28Q26,26 28,26L35,26"
+        android:strokeWidth="3.2"
+        android:strokeColor="#A7F3D0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M73,26L80,26Q82,26 82,28L82,35"
+        android:strokeWidth="3.2"
+        android:strokeColor="#A7F3D0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M26,73L26,80Q26,82 28,82L35,82"
+        android:strokeWidth="3.2"
+        android:strokeColor="#A7F3D0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M73,82L80,82Q82,82 82,80L82,73"
+        android:strokeWidth="3.2"
+        android:strokeColor="#A7F3D0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Spreadsheet card body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,31h36a4,4 0 0,1 4,4v38a4,4 0 0,1 -4,4h-36a4,4 0 0,1 -4,-4v-38a4,4 0 0,1 4,-4z" />
+
+    <!-- Sheet header band (representing custom columns) -->
+    <path
+        android:fillColor="#D2F5E1"
+        android:pathData="M36,31h36a4,4 0 0,1 4,4v8h-44v-8a4,4 0 0,1 4,-4z" />
+
+    <!-- Header column divider & header bar accents -->
+    <path
+        android:fillColor="#0F7B45"
+        android:pathData="M37,35.5h12v3h-12z M54,35.5h17v3h-17z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32,43L76,43 M51.5,31L51.5,43"
+        android:strokeWidth="1.4"
+        android:strokeColor="#0F7B45" />
+
+    <!-- Serial barcode stripes inside the sheet -->
+    <path
+        android:fillColor="#0B5E34"
+        android:pathData="M38,48h3.5v22h-3.5z M43.5,48h1.8v22h-1.8z M47.5,48h4.2v22h-4.2z M53.8,48h2.0v22h-2.0z M58.0,48h3.8v22h-3.8z M63.8,48h1.8v22h-1.8z M67.5,48h2.5v22h-2.5z" />
+
+    <!-- Laser scan line across barcode -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,59L79,59"
+        android:strokeWidth="2.8"
+        android:strokeColor="#22E58B"
+        android:strokeLineCap="round" />
+</vector>
